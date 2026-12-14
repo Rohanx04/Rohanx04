@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://github.com/Rohanx04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-27-00C2FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0f2027"/></a>
+<a href="https://github.com/Rohanx04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/repos-44-00C2FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0f2027"/></a>
 <a href="https://github.com/Rohanx04?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Rohanx04?style=for-the-badge&color=00C2FF&labelColor=0f2027"/></a>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Rohanx04&label=Profile+Views&color=0f2027&style=for-the-badge"/>
 
@@ -22,14 +22,14 @@
 | -------------------- | -------------------------------------------------------------- |
 | 🎯 Focus             | Backend systems, automation, desktop & internal tooling          |
 | 🐍 Primary languages | HTML · JavaScript · Python                                       |
-| 🧪 Also shipping in  | TypeScript · Rust · PHP (Laravel) · Kotlin                       |
-| 🌍 Domains           | SaaS · CRM · Ecommerce · Dev tools · Community · Esports         |
+| 🧪 Also shipping in  | TypeScript · Rust · PHP · Kotlin · Swift                         |
+| 🌍 Domains           | SaaS · CRM · Ecommerce · Transport · Dev tools · Community · Esports |
 | 🚀 Startup           | Tachyel Technologies                                             |
-| 📦 Repositories      | 32                                                               |
-| ⌨️ Commits           | 1,940                                                            |
-| 📈 Commit average    | ~5.0 per day · busiest day hit 61                                |
+| 📦 Repositories      | 44                                                               |
+| ⌨️ Commits           | 2,268                                                            |
+| 📈 Commit average    | ~6.0 per day · busiest day hit 61                                |
 | 🔥 Best streak       | 18 days                                                          |
-| 🏗️ Infrastructure    | Desktop HUDs · Discord bots · Web platforms · Admin dashboards   |
+| 🏗️ Infrastructure    | Desktop HUDs · iOS & Android apps · Web platforms · Admin dashboards |
 
 <sub>Activity figures cover a rolling 12-month window and come from the metrics card below, regenerated every 12 hours by GitHub Actions.</sub>
 
@@ -59,18 +59,22 @@
 
 | Project            | What it is                                                 | Stack           | Status         |
 | ------------------ | ---------------------------------------------------------- | --------------- | -------------- |
-| **job-search**     | AI job application framework on Claude Code — evaluate postings, tailor CVs, write cover letters, prep interviews | JavaScript      | 🔥 Active       |
-| **CodeNotch**      | Always-on-top Windows HUD for AI assistant usage limits     | Rust · Tauri    | 🔥 Active       |
+| **Essence & Era**  | Storefront + deployment infrastructure                      | HTML / JS       | 🔥 Active       |
+| **Amigo CRM**      | CRM platform — pipelines, admin, automation                 | JavaScript      | 🔥 Active       |
 | **aadh.online**    | Web platform + backend services                             | HTML / JS       | 🔥 Active       |
-| **RideSync-OS**    | Bike OS — companion app                                     | Kotlin          | 🔥 Active       |
-| **Atelier**        | Early-stage build                                           | JavaScript      | 🟢 In progress  |
-| **Amigo CRM**      | CRM platform — pipelines, admin, automation                 | JavaScript      | 🟢 In progress  |
-| **LCF**            | Website & platform for LCF Church                           | TypeScript      | 🟢 In progress  |
-| **Essence & Era**  | Storefront + deployment infrastructure                      | HTML / JS       | 🟢 In progress  |
-| **Furnishield**    | Product & storefront platform                               | HTML / JS       | 🟢 In progress  |
-| **dev-automobil**  | Automotive landing page                                     | TypeScript      | 🌱 New          |
+| **LCF**            | Website & platform for LCF Church                           | TypeScript      | 🔥 Active       |
+| **Bhavai**         | Couture storefront + atelier admin — pieces, orders, bookings, fabric inventory | Next.js · TypeScript | 🔥 Active |
+| **Furnishield**    | Storefront, CRM & accounts portal, plus an iPhone/iPad app for managers and supervisors | PHP · JS · Capacitor | 🔥 Active |
+| **GAOAT**          | Storefront + admin dashboard for gaoat.store                | HTML / CSS      | 🔥 Active       |
+| **TachyEl**        | Startup site + infrastructure platforms                     | HTML / JS       | 🔥 Active       |
+| **RideSync-OS**    | Bike OS — companion app                                     | Kotlin          | 🟢 In progress  |
+| **RailSphere**     | Indian Railways live tracking — timetables, live map, railfan gallery | Next.js · FastAPI · Redis | 🟢 In progress |
+| **dev-automotiv**  | Automotive landing page                                     | TypeScript      | 🟢 In progress  |
 | **skill_link**     | Skills / matching platform                                  | HTML / JS       | 🟢 In progress  |
-| **TachyEl**        | Startup site + infrastructure platforms                     | HTML / JS       | 🟢 In progress  |
+| **job-search**     | AI job application framework on Claude Code — evaluate postings, tailor CVs, write cover letters, prep interviews | JavaScript      | 🟢 In progress  |
+| **CodeNotch**      | Always-on-top Windows HUD for AI assistant usage limits     | Rust · Tauri    | 🟢 Shipped      |
+| **OpportuneX**     | Landing page for a managed job search service               | HTML            | 🟢 Shipped      |
+| **Atelier**        | Early-stage build                                           | JavaScript      | 🟢 In progress  |
 | **laravel-crm**    | CRM rebuild on Laravel                                      | PHP             | 🧪 Experimental |
 
 <details>
@@ -82,6 +86,8 @@
 
 - 🛒 [gaoat.store](https://gaoat.store) — storefront, admin dashboard, product management
 - 🕯️ [essenceandera.com](https://essenceandera.com) — storefront + deployment infrastructure
+- 🛋️ [furnishield.in](https://furnishield.in) — storefront, CRM & accounts portal, iOS app for the field team
+- 👗 Studio of Shribhavai — couture storefront + atelier management workspace
 
 **Tachyel infrastructure**
 
@@ -92,6 +98,7 @@
 **Web platforms**
 
 - 🔗 [aadh.online](https://aadh.online) — full-stack web platform
+- 🚆 RailSphere — Indian Railways tracking on a self-hosted, zero-API-cost stack
 
 Every system ships with the boring-but-essential parts: frontend UI, backend
 logic, database integration, auth, and hosting infrastructure.
@@ -122,15 +129,18 @@ turning repetitive operational work into software that runs itself.
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -144,12 +154,12 @@ turning repetitive operational work into software that runs itself.
 
 | Layer          | Tools                                          |
 | -------------- | ---------------------------------------------- |
-| Backend        | Python, Node.js, Express, Laravel               |
+| Backend        | Python, FastAPI, Node.js, Express, PHP, Laravel |
 | Automation     | discord.py / discord.js, schedulers, webhooks   |
-| Data           | MySQL, PostgreSQL, SQLite                       |
-| Frontend       | HTML, CSS, JavaScript, TypeScript, React, Tailwind |
+| Data           | MySQL, PostgreSQL, SQLite, Redis                |
+| Frontend       | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind |
 | Desktop        | Rust, Tauri v2                                  |
-| Mobile         | Kotlin (Android)                                |
+| Mobile         | Kotlin (Android), Capacitor + Swift (iOS)       |
 | Infrastructure | Linux, Docker, Git, GitHub Actions              |
 
 </details>
@@ -274,10 +284,10 @@ $ cat current_obsession.txt
 local-first tools — software that runs on your machine, not someone else's
 
 $ ls ~/projects | wc -l
-32 (the honest number is "too many")
+44 (the honest number is "too many")
 
 $ cat this_week.log
-shipped a Rust HUD that tells me how much AI budget I just set on fire
+turned a PHP admin panel into an iPhone + iPad app for the Furnishield team
 
 $ uptime
 online far more than is medically advisable
