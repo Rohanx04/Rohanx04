@@ -1,0 +1,41 @@
+# Redraws assets/languages.svg from every repository you own, private ones
+# included. GitHub's built-in token can only see this repository, so this
+# needs the same METRICS_TOKEN secret as the metrics workflow: a classic PAT
+# with the `read:user` and `repo` scopes. Without it the job does nothing and
+# the card stays as it is.
+
+name: Update Languages Card
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  languages:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    steps:
+      - name: Skip without METRICS_TOKEN
+        if: env.GH_TOKEN == ''
+        run: echo "::notice::Add a METRICS_TOKEN secret to keep the languages card up to date."
+
+      - uses: actions/checkout@v4
+        if: env.GH_TOKEN != ''
+
+      - name: Draw the card
+        if: env.GH_TOKEN != ''
+        run: python3 scripts/languages.py
+
+      - name: Commit if it changed
+        if: env.GH_TOKEN != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/languages.svg
+          git diff --cached --quiet || git commit -m "Update assets/languages.svg - [Skip GitHub Action]"
+          git push
