@@ -38,8 +38,23 @@ jobs:
           plugin_isocalendar_duration: full-year
           plugin_lines: yes
 
+      - name: Achievements card
+        uses: lowlighter/metrics@latest
+        continue-on-error: true
+        with:
+          filename: assets/metrics.achievements.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: Rohanx04
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
+          plugin_achievements_limit: 8
+
       # The languages plugin needs to clone your repositories to measure them.
-      # The built-in GITHUB_TOKEN is scoped to this repo only, so with 22 of 27
+      # The built-in GITHUB_TOKEN is scoped to this repo only, so with most
       # repositories private it renders an empty "0 Languages" card. The README
       # uses assets/languages.svg instead. Add a METRICS_TOKEN secret and
       # uncomment this step to get byte-accurate, auto-updating language stats.
